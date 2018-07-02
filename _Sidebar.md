@@ -1,2 +1,2 @@
-[Usage/Examples](Usage)  
-[API Documentation](API-Documentation)
+**[Usage/Examples](Usage)**  
+**[API Documentation](API-Documentation)**
