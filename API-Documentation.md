@@ -1,0 +1,4 @@
+ - Module: `SensibleRoutes`
+   - [`VERSION`](Version)
+ - [Class: `SensibleRoute`](SensibleRoute)
+ - [Class: `SensibleRouteCollection`](SensibleRouteCollection)
