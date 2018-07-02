@@ -1,4 +1,4 @@
  - Module: `SensibleRoutes`
    - [`VERSION`](https://github.com/ArtOfCode-/sensible_routes/wiki/SensibleRoutes::VERSION)
  - [Class: `SensibleRoute`](https://github.com/ArtOfCode-/sensible_routes/wiki/Class:-SensibleRoute)
- - [Class: `SensibleRouteCollection`](API-Documentation-SensibleRouteCollection)
+ - [Class: `SensibleRouteCollection`](https://github.com/ArtOfCode-/sensible_routes/wiki/Class:-SensibleRouteCollection)
